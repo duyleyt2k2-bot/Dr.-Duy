@@ -1,0 +1,4 @@
+# Cấu hình cho Netlify: chạy lệnh nào để build, lấy thư mục nào để đưa lên mạng
+[build]
+  command = "npm run build"
+  publish = "dist"
